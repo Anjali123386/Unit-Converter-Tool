@@ -67,6 +67,6 @@ Created for learning and internship purposes.
 
 ## Application Output
 
-Here is the preview of the Unit-Converter-Tool Application.
+Here is the preview of the Unit Converter Tool Application.
 
-![Unit-Converter-Tool Application](screenshots/unit-converter.png)
+![Unit Converter Tool Application](screenshot/unit-converter.png)
